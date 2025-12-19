@@ -1,0 +1,6 @@
+FROM base_image
+WORKDIR /app
+COPY . .
+RUN install_dependencies
+EXPOSE port_number
+CMD ["command"]
